@@ -1,0 +1,19 @@
+Here are some tips for better optimisation of the desktop app 
+
+========== tips    ===========
+[ ! ] use datastructure objects , to enhance performance, and reduce memory.=
+========== advices ===========
+1. do not use unecessary elements
+2. for graphics & design repeadly => use canva and image icons 
+3. avoid adding css to elements using javafx , instead put the css to the file.css
+4. closing non used scenes
+5. use ListView instead of adding each element to the parent root
+6. use new Image(url, 300, 200, true, true); to load images : //( url ,width:300 , height:200 ,preserveRatio : true,smoothLoading:true)
+7. Avoid creating unnecessary UI components
+8. Remove unused Listeners & testing prints
+9. load images and heavey ressources only when needed
+10. use image smooth 
+11. use 'Task' and 'Threading' for long tasks and services
+12. Limit animations
+13. load modules and screens dynamically  only when needed , and close non used windows
+14. use setOnEvent(null) to clear & release unused event listeners
